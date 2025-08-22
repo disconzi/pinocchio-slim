@@ -1,0 +1,1165 @@
+{
+  "title": "aeropuerto_STG_12",
+  "subtitle": "Imported segment",
+  "recordingDateTime": "2024-07-06T09:13",
+  "filename": "aeropuerto_STG_12",
+  "content": [
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 9.97,
+      "end": 10.65,
+      "text": " Buenos días.",
+      "id": "1"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 11.61,
+      "end": 12.16,
+      "text": " ¿Cómo estás?",
+      "id": "2"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 12.97,
+      "end": 14.07,
+      "text": " ¿Es tarde ya?",
+      "id": "3"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 15.42,
+      "end": 17.04,
+      "text": " Buenos días.",
+      "id": "4"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 17.02,
+      "end": 18.93,
+      "text": " Tiene que ser a seguridad, pero...",
+      "id": "5"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 19.61,
+      "end": 21.07,
+      "text": " No puede embarcar.",
+      "id": "6"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 22.0,
+      "end": 23.08,
+      "text": " Es decir, que si gusta, pues...",
+      "id": "7"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 23.08,
+      "end": 24.38,
+      "text": " Yo no puedo embarcar.",
+      "id": "8"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 24.97,
+      "end": 27.67,
+      "text": " Yo claramente estoy haciendo un paso importante... ¡Tené paso, no!",
+      "id": "9"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 27.03,
+      "end": 31.54,
+      "text": " ¿Qué le pasó? Pero, ¿qué hizo anoche? ¿Ah? ¿Qué hizo usted anoche en el embarque?",
+      "id": "10"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 31.91,
+      "end": 32.89,
+      "text": " ¡Anoche!",
+      "id": "11"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 33.17,
+      "end": 35.25,
+      "text": " Sí, anoche en el parque.",
+      "id": "12"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 35.37,
+      "end": 37.46,
+      "text": " Eso pasó ayer a la una de la tarde.",
+      "id": "13"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 37.51,
+      "end": 40.09,
+      "text": " ¿Qué hizo? ¿Y qué pasó adentro en el ataque?",
+      "id": "14"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 40.72,
+      "end": 43.72,
+      "text": " del embarque y estoy acusado de agresión.",
+      "id": "15"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 43.96,
+      "end": 45.85,
+      "text": " vivió y vivió en la ciudad.",
+      "id": "16"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 45.85,
+      "end": 50.99,
+      "text": " No, yo no vi la cámara, la PDI vio la cámara y la PDI comprobó que no pasó nada.",
+      "id": "17"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 51.69,
+      "end": 52.17,
+      "text": " ¿Sí?",
+      "id": "18"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 52.93,
+      "end": 57.05,
+      "text": " ¿Podemos comprobar esto con la PDI? No, pero me gustaría comprobar esto con la PDI.",
+      "id": "19"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 56.46,
+      "end": 63.24,
+      "text": " No, conmigo no, con el Supervisor de Seguridad. ¿Y a dónde está el Supervisor de Seguridad? Él está en un procedimiento y viene para acá.",
+      "id": "20"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 63.24,
+      "end": 64.32,
+      "text": " Ya, es lo mismo de ayer.",
+      "id": "21"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 65.86,
+      "end": 79.48,
+      "text": " Ah, bueno, lo mismo de ayer, está me diciendo eso, pero la PDI ya confirmó que no pasó nada en la cámara. Entonces, ahora yo quiero entender, porque esto fueron afirmaciones falsas, ¿esto es afirmación falsa?",
+      "id": "22"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 80.22,
+      "end": 82.62,
+      "text": " ¿Dónde está la pedi que le dijo que no usted vio las cámaras?",
+      "id": "23"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 83.38,
+      "end": 83.82,
+      "text": " Mira.",
+      "id": "24"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 83.82,
+      "end": 85.91,
+      "text": " La verdadera ilusión que sucedió en las cámaras...",
+      "id": "25"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 85.91,
+      "end": 87.95,
+      "text": " Yo no, yo no porque no me dieron.",
+      "id": "26"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 87.75,
+      "end": 92.86,
+      "text": " Y la pedí, posible que le diga eso a los pasajeros de que no, con violencia.",
+      "id": "27"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 93.48,
+      "end": 97.67,
+      "text": " Si hubiese pasado la agresión como pasó acá, yo no tendría que haber liberado.",
+      "id": "28"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 99.78,
+      "end": 105.96,
+      "text": " ¡Ajá! ¡Ajá! ¡Claramente que yo no sería liberado!",
+      "id": "29"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 105.55,
+      "end": 114.98,
+      "text": " Pero tienes que bajar el tono, porque conmigo no ha sido. Tienes que esperar el supervisor de seguridad. ¿Y todo lo que pasó contigo? Que la BDI, que la BDI... ¡Me sacaron las puertas y ya!",
+      "id": "30"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 114.98,
+      "end": 117.41,
+      "text": "",
+      "id": "31"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 117.68,
+      "end": 121.53,
+      "text": " Porque si tú, si alguien te sacó de la PDI, imposible que te diga...",
+      "id": "32"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 122.14,
+      "end": 124.05,
+      "text": " Bueno, vamos a hablar con la Fede en un minuto.",
+      "id": "33"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 126.48,
+      "end": 131.74,
+      "text": " El gobierno no le pasó nada en el empate, pero él te lo dijo a ti.",
+      "id": "34"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 135.13,
+      "end": 138.46,
+      "text": " Y eso está también... Yo no iría a mentir a los carabineros.",
+      "id": "35"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 139.23,
+      "end": 141.78,
+      "text": " Yo no voy a mentir, es solo para el dinero.",
+      "id": "36"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 142.71,
+      "end": 146.03,
+      "text": " por favor, pero llama también a alguien de la PDI para confirmar esto.",
+      "id": "37"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 146.81,
+      "end": 147.82,
+      "text": " ¿A ver por qué no?",
+      "id": "38"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 148.31,
+      "end": 155.97,
+      "text": " Por fin, arreglamos un contacto con ellos para ver un tema así. Fue ese el que vino directamente con la subdivisión de seguridad. Y el que iba a llegar...",
+      "id": "39"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 155.97,
+      "end": 160.38,
+      "text": " Esto no es seguridad, es lo que parece nuestra actuación.",
+      "id": "40"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 160.38,
+      "end": 163.99,
+      "text": " No, yo estoy explicando, yo estoy explicando exactamente esto.",
+      "id": "41"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 164.17,
+      "end": 166.74,
+      "text": " No, pero de vuelta digo, como le dicen a sus estudiantes... ¡Cállate!",
+      "id": "42"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 166.4,
+      "end": 168.9,
+      "text": " Está en la palabra de una persona.",
+      "id": "43"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 169.61,
+      "end": 170.2,
+      "text": " contra",
+      "id": "44"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 170.96,
+      "end": 188.66,
+      "text": " palabra, pero aquí yo estoy confirmando esta palabra en documento, si yo estuviera mentiendo eso pesa para mí, yo no iría a mentir para otra evidencia, te garanto que no iría a mentir para otra evidencia, un detalle que viste en tu pasado, después de muchas luchas, a las 11 de la noche,",
+      "id": "45"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 190.21,
+      "end": 197.62,
+      "text": " La PDI no es de la constancia, es de la gana o la pérdida. ¿Puedo leer eso? ¿No? ¿Puedo leer eso? Sí, claro, eso es de la constancia, no es de la PDI, es de la constancia.",
+      "id": "46"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 197.62,
+      "end": 200.73,
+      "text": " Acuérdense que subte. Sí.",
+      "id": "47"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 200.73,
+      "end": 206.21,
+      "text": " No me pasaron nada, mira, me pasaron este porque yo peleé mucho y para mi pasaron algo.",
+      "id": "48"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 206.21,
+      "end": 209.53,
+      "text": " con el que se va a industrializar, con el que se va a industrializar.",
+      "id": "49"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 210.43,
+      "end": 212.5,
+      "text": " Mira, si estuviese, pasaría una agresión.",
+      "id": "50"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 213.28,
+      "end": 219.51,
+      "text": " la PDI se hubiera liberado y se hubiera llevado a la tribunera para hacer una denuncia o algo, ¿cierto?",
+      "id": "51"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 220.5,
+      "end": 226.17,
+      "text": " Dale, gente, por favor. Mira, está tan triste esto, porque yo estoy sufriendo con esto.",
+      "id": "52"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 227.42,
+      "end": 233.26,
+      "text": " Yo no hice nada, tengo testigos dentro del vuelo, no tiene un testigo.",
+      "id": "53"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 234.21,
+      "end": 243.98,
+      "text": " que vio, lo que están diciendo que vio, empezaron con la agresión y después vieron que no tenía agresión y pasaron que yo pasé sin mostrar mi bordo en paz.",
+      "id": "54"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 243.98,
+      "end": 255.21,
+      "text": " ¿Esto es una declaración que tú hiciste en Carabinero? ¿Sí? ¿Y dónde tiene el tema de que dice acá ahora que es la PDI no terrestre? Dice que no hay nada en las cámaras.",
+      "id": "55"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 256.35,
+      "end": 260.02,
+      "text": " Claro, claro, pero yo te digo...",
+      "id": "56"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 262.07,
+      "end": 297.33,
+      "text": " No, yo pedí mucho y creí que para conseguir eso de la Alacrán fue una lucha de las 3 de la tarde a las 11 de la noche. Entonces la PDI yo estoy intentando también, pero parece que están todos juntos en eso, porque nadie quiere pasar información. Pero yo voy a cenar, yo voy a todo, voy a enloquecer porque fue extremadamente injusto, fue información, fueron dos alegaciones falsas. Yo quiero el nombre del chico que estaba en la acusación y también quiero el nombre del piloto, porque voy a hacer una denuncia contra las dos personas también.",
+      "id": "57"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 297.82,
+      "end": 300.63,
+      "text": " ¿Ya? Cuando llegues, subí al... Súbete, súbete. Súbete.",
+      "id": "58"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 300.34,
+      "end": 304.46,
+      "text": " Va a hablar recién con él, se llama Nicolás, está adentro y viene para acá.",
+      "id": "59"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 304.57,
+      "end": 306.89,
+      "text": " Nicolás, ya no he odiado ir entonces, qué bueno.",
+      "id": "60"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 307.38,
+      "end": 309.01,
+      "text": " ¿Puede esperar acá nomás ahí dentro del fondo?",
+      "id": "61"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 308.94,
+      "end": 312.17,
+      "text": " Sí, yo estoy esperando hasta hace más de 24 horas.",
+      "id": "62"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 313.48,
+      "end": 313.53,
+      "text": " Subtítulos por la comunidad de Amara.org",
+      "id": "63"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 313.53,
+      "end": 315.21,
+      "text": " Ah, es mucho problema, sí.",
+      "id": "64"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 315.75,
+      "end": 316.2,
+      "text": "",
+      "id": "65"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 316.2,
+      "end": 318.43,
+      "text": " Sí, hablé con él recién para que viniera.",
+      "id": "66"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 319.53,
+      "end": 322.31,
+      "text": " Ahí cuando esté acá el Nicolás, ahí va a hablar contigo.",
+      "id": "67"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 323.47,
+      "end": 328.35,
+      "text": " Sí, pero lo que quiero es comprobar eso.",
+      "id": "68"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 329.36,
+      "end": 329.73,
+      "text": " porque...",
+      "id": "69"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 332.25,
+      "end": 335.3,
+      "text": " ¿Puedo tener acceso para que podamos comprobar esto?",
+      "id": "70"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 335.3,
+      "end": 340.64,
+      "text": " Claro, ahí tendría que preguntarle al chico de seguridad, porque nosotros no tenemos...",
+      "id": "71"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 340.64,
+      "end": 350.12,
+      "text": " Pero lo que digo es porque está todo pensando, o parece, que yo soy el incorrecto, que están contra mí. Mira, yo no he enseñado a nadie.",
+      "id": "72"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 350.12,
+      "end": 363.08,
+      "text": " Por eso es que para nosotros, por ejemplo, por ejemplo, un golpe, yo como jefa de él, yo no le puedo decir ya apurece, no, eso es ilegal. Sí, claro. Y hacer así. No, claro. En Chile eso no corresponde.",
+      "id": "73"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 363.08,
+      "end": 365.24,
+      "text": " Yo puedo mostrar lo que hice aquí también.",
+      "id": "74"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 364.35,
+      "end": 368.61,
+      "text": " Ni tampoco hacer, ni tampoco, ni siquiera yo hacerle a él.",
+      "id": "75"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 369.24,
+      "end": 369.53,
+      "text": " ¡Adiós!",
+      "id": "76"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 369.53,
+      "end": 372.09,
+      "text": " ¡Claro! ¡Claro que no!",
+      "id": "77"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 372.19,
+      "end": 377.44,
+      "text": " Entonces, ahí para que tú abres con el supervisor y vente para acá, porque nosotros no tenemos acceso a las cámaras.",
+      "id": "78"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 377.63,
+      "end": 383.63,
+      "text": " Pero no entiendo, mira, si usted no tiene acceso a la cámara, ¿cómo, qué?",
+      "id": "79"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 384.58,
+      "end": 386.6,
+      "text": " Hicieron dos aprobaciones.",
+      "id": "80"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 388.58,
+      "end": 390.11,
+      "text": " ¿Para qué propósito?",
+      "id": "81"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 390.74,
+      "end": 395.11,
+      "text": " que no sé qué le estuvo, el pasó con el chico, ¿qué pasó con el chico? Ya promedio la cámara.",
+      "id": "82"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 393.05,
+      "end": 404.47,
+      "text": " Me atraumé en la cámara. Yo cuestioné al piloto, que estaba esperando que él voló y yo estaba atrasado. Me hizo una pregunta de si picó.",
+      "id": "83"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 404.73,
+      "end": 407.39,
+      "text": " Es que tú no puedes ser desastruto porque el contrario deja... ¡Mira, tú no puedes ser desastruto!",
+      "id": "84"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 406.72,
+      "end": 412.56,
+      "text": " Mira, yo hice una pregunta a la persona afuera antes del encuentro.",
+      "id": "85"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 413.13,
+      "end": 418.53,
+      "text": " ¿Pero qué problema tiene este con el chico que estaba embarcando? ¿Te acuerdas cuando el chico se encuentra...?",
+      "id": "86"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 418.73,
+      "end": 422.87,
+      "text": " ¡Gracias por ver el video! ¡Suscríbete!",
+      "id": "87"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 423.71,
+      "end": 430.02,
+      "text": " El boarding demoró menos de 15 minutos, fue muy rápido.",
+      "id": "88"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 430.97,
+      "end": 432.55,
+      "text": " con tu toca, ¿eh? Sí.",
+      "id": "89"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 433.23,
+      "end": 436.57,
+      "text": "",
+      "id": "90"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 437.87,
+      "end": 439.39,
+      "text": " ¡Y eso me verá!",
+      "id": "91"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 440.96,
+      "end": 458.04,
+      "text": " Y de ahí después, yo creo que vieron a la cámara que eso no pasó, que no fue una agresión y de ahí cambiaron la historia, cambiaron la narrativa. Y de ahí fue otra alegación falsa que dijeron que yo pasé sin mostrar mi boarding pass. ¿A quién que yo mostré mi boarding pass? A la misma persona.",
+      "id": "92"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 459.94,
+      "end": 461.14,
+      "text": " ¿Ah? Entonces...",
+      "id": "93"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 462.54,
+      "end": 463.72,
+      "text": " gente, yo estoy...",
+      "id": "94"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 464.53,
+      "end": 464.94,
+      "text": " mal",
+      "id": "95"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 465.85,
+      "end": 466.76,
+      "text": " Yo estoy acá.",
+      "id": "96"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 467.43,
+      "end": 468.33,
+      "text": " en medio de un divorcio.",
+      "id": "97"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 470.22,
+      "end": 476.55,
+      "text": " Yo estoy acá desde las 11 de la mañana, y fui sacado del ruido a las 8. Allí sí, sí, sí, me agresionan.",
+      "id": "98"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 477.56,
+      "end": 478.5,
+      "text": "",
+      "id": "99"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 479.18,
+      "end": 485.9,
+      "text": " Mira, yo tuve que quedarme detrás de todos para conseguir un documento que al menos dijese lo que pasó.",
+      "id": "100"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 487.13,
+      "end": 501.54,
+      "text": " Toda la noche con frío, con hambre, yendo para allá, para acá, intentando resolver, igual hablaba con la persona y parecía que yo soy malo. Mira, mira la cámara. Si yo tuviese hecho una agresión, la PDI no tenía, me hubiera dejado salir. Es como estar tan tranquilo.",
+      "id": "101"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 503.38,
+      "end": 504.56,
+      "text": " Alguien se quedó.",
+      "id": "102"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 506.01,
+      "end": 508.93,
+      "text": " y el piloto simplemente decidió que no iba a salir.",
+      "id": "103"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 509.32,
+      "end": 515.04,
+      "text": " O sea, si el piloto decidió que no embarcabas, ya es algo totalmente distinto al servicio pasajero. ¡Claro!",
+      "id": "104"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 515.04,
+      "end": 518.35,
+      "text": " pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero, pero",
+      "id": "105"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 519.85,
+      "end": 526.02,
+      "text": " el filósofo tiene la mayor autonomía a decidir si alguien se queda o no.",
+      "id": "106"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 526.8,
+      "end": 527.58,
+      "text": " No puede ser eso.",
+      "id": "107"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 528.24,
+      "end": 528.34,
+      "text": "",
+      "id": "108"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 529.97,
+      "end": 531.41,
+      "text": " no puede ser",
+      "id": "109"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 531.41,
+      "end": 538.16,
+      "text": " Es lo que te decía Mauricio, le conocemos en verdad los motivos porque nos sabemos muy bien la historia.",
+      "id": "110"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 538.12,
+      "end": 540.22,
+      "text": " Ya, ¿tienes cámara dentro del huevo?",
+      "id": "111"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 540.22,
+      "end": 540.47,
+      "text": "",
+      "id": "112"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 540.47,
+      "end": 540.89,
+      "text": "",
+      "id": "113"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 540.89,
+      "end": 571.54,
+      "text": " Yo tengo varias grabaciones. No grabaciones de vídeo, grabaciones de audio. Ya? Y explicando até mismo, disculpe, disculpe te cortar, explicando até mismo lo chico de la segurancia, también de la DGAC, diciendo yo vi que fue una agresión, yo vi en la cámara. Y después, lo que tú pasó sin mostrar tu boarding pass, como hasta las personas dentro del vuelo estaban cuestionando, todos estaban cuestionando, todos estábamos juntos.",
+      "id": "114"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 545.8,
+      "end": 546.56,
+      "text": " ¿Qué?",
+      "id": "115"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 572.36,
+      "end": 573.24,
+      "text": " ¿Nadie vio nada?",
+      "id": "116"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 573.87,
+      "end": 583.32,
+      "text": " Había una señora que estaba a mi lado, también no vio nada y todos estaban... ¿Por qué cambiaron de narrativa? ¿Porque una no funcionó? ¿Entiendes? ¿Cómo está tan claro eso?",
+      "id": "117"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 585.51,
+      "end": 586.69,
+      "text": " para",
+      "id": "118"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 589.26,
+      "end": 591.53,
+      "text": " Pero ahí tranquila, ahí tienes que verle con el surso cuando llegue.",
+      "id": "119"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 591.96,
+      "end": 596.73,
+      "text": " Y él te va a decir, efectivamente, si...",
+      "id": "120"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 596.73,
+      "end": 598.03,
+      "text": "",
+      "id": "121"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 598.03,
+      "end": 600.48,
+      "text": " o si mantienen la negación de Madrid. Mira. Yo te lo digo.",
+      "id": "122"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 600.48,
+      "end": 605.47,
+      "text": " Yo no voy a viajar a Marcolatán, yo no quiero viajar a Marcolatán, nunca más.",
+      "id": "123"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 605.47,
+      "end": 606.54,
+      "text": " A ver, dejen que vaya con el ensurrecido.",
+      "id": "124"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 606.54,
+      "end": 609.2,
+      "text": " cuando lleguen, porque como les explicaba acá, no saben muy bien la historia, entonces... ¡Cállate!",
+      "id": "125"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 609.07,
+      "end": 615.33,
+      "text": " Entonces aquí vamos a investigar la historia, porque si usted no va a investigar la historia, voy yo a investigar.",
+      "id": "126"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 615.33,
+      "end": 621.72,
+      "text": " Yo pues te gasté, si va mucho. Lo que te digo, tienes que esperar acá, que llegue el subdivisor de seguridad y él te va a dar la indicación.",
+      "id": "127"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 623.02,
+      "end": 629.47,
+      "text": " Él maneja el procedimiento, entonces él te va a dar la información de lo que va a pasar si mantienes la negativa de embarque.",
+      "id": "128"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 629.03,
+      "end": 634.13,
+      "text": " Mira, puede mantenerla, yo no me importo, lo que quiero saber es exactamente...",
+      "id": "129"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 635.59,
+      "end": 638.97,
+      "text": " ¿Cuál fue, principalmente, la carta de desembarque del piloto?",
+      "id": "130"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 638.01,
+      "end": 641.01,
+      "text": " Ahí yo lo desconozco, ahí tenés que ver dónde está mi teléfono.",
+      "id": "131"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 641.01,
+      "end": 651.88,
+      "text": " Yo me gustaría saber exactamente lo que fue pasado porque la PDI pidió una carta de desembarque para que pudiesen cerrar esto.",
+      "id": "132"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 652.77,
+      "end": 655.52,
+      "text": " ¿Pasaron esa carta a la PDI?",
+      "id": "133"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 656.5,
+      "end": 663.76,
+      "text": " La LATAM no quieren pasar, la DGAC no quieren pasar. Parece que están comunados, ¿entiendes?",
+      "id": "134"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 665.09,
+      "end": 666.53,
+      "text": " Es una TV distinta, entonces no...",
+      "id": "135"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 666.53,
+      "end": 671.54,
+      "text": " Son áreas distintas, pero que están siendo tan entrelazadas.",
+      "id": "136"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 671.54,
+      "end": 676.48,
+      "text": " no funciona de la misma forma, todo funciona con distorsión y vento. Por eso te digo, policía, algo totalmente diferente.",
+      "id": "137"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 676.48,
+      "end": 682.71,
+      "text": " Pero donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a otro lado, donde voy me mandan a",
+      "id": "138"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 682.71,
+      "end": 686.94,
+      "text": " Después te digo, puedes filar acá tranquilamente y él va a llegar acá.",
+      "id": "139"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 687.21,
+      "end": 688.53,
+      "text": " ¿Por qué no está adentro? ¡Claro!",
+      "id": "140"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 688.53,
+      "end": 691.11,
+      "text": " Tiene que salir del embarque para venir a hablar contigo.",
+      "id": "141"
+    },
+    {
+      "speaker": "Latam Supervisora  (very rude)",
+      "start": 690.81,
+      "end": 693.04,
+      "text": " Y la TAM está aquí afuera.",
+      "id": "142"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 697.47,
+      "end": 697.56,
+      "text": "",
+      "id": "143"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 699.43,
+      "end": 706.52,
+      "text": " Vamos a resolver esto y descubrir lo que pasó, por favor, porque si viene una persona y va a hablar, vamos a mirar a la cámara.",
+      "id": "144"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 706.82,
+      "end": 708.85,
+      "text": " el día que voy a renunciar, el día que voy a renunciar.",
+      "id": "145"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 708.85,
+      "end": 711.06,
+      "text": " ¡Ay, porque estoy cansado de eso!",
+      "id": "146"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 711.97,
+      "end": 712.76,
+      "text": " ¿Cual es el peor?",
+      "id": "147"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 713.56,
+      "end": 714.91,
+      "text": " Eso fue hecho de mafé.",
+      "id": "148"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 715.68,
+      "end": 719.01,
+      "text": " Esas fueron dos calculaciones falsas y su defamación.",
+      "id": "149"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 719.73,
+      "end": 726.18,
+      "text": " y también me prohibieron de volar. 85% de los vuelos para dónde voy, a la tarde.",
+      "id": "150"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 727.43,
+      "end": 729.4,
+      "text": " me dificultaron la vida.",
+      "id": "151"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 730.35,
+      "end": 731.53,
+      "text": " de propósito.",
+      "id": "152"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 732.25,
+      "end": 737.52,
+      "text": " Me hicieron mal de propósito, sabiendo que estaban incorrectos.",
+      "id": "153"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 738.53,
+      "end": 739.86,
+      "text": " sabiendo que estaban mentiendo.",
+      "id": "154"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 742.29,
+      "end": 742.58,
+      "text": " Sí.",
+      "id": "155"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 743.32,
+      "end": 747.29,
+      "text": " Es triste eso, muy triste, muy triste, muy triste la actitud.",
+      "id": "156"
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 748.0,
+      "end": 753.97,
+      "text": " No de ustedes ahora, pero de la mayoría de las personas con las que voy a hablar que me miran como lo malo.",
+      "id": "157"
+    },
+    {
+      "speaker": "SPEAKER_02",
+      "start": 753.97,
+      "end": 757.38,
+      "text": " Digo, tenés que cuidar al paciente, o sea, no va a venir al tiro.",
+      "id": "158"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 763.47,
+      "end": 766.16,
+      "text": " Bueno, sí, sé. Me voy a caer en la puta caga, te voy a mover y se me va a ir el perreo y la cunella.",
+      "id": "159"
+    },
+    {
+      "speaker": "SPEAKER_01",
+      "start": 767.1,
+      "end": 767.24,
+      "text": "",
+      "id": "160"
+    }
+  ],
+  "metadata": {
+    "timestamps": {
+      "QuickTime Movie Header.Created": "2024-07-06T17:13:54.000Z",
+      "QuickTime Movie Header[0].Preview Time": "0",
+      "QuickTime Movie Header[0].Poster Time": "0",
+      "QuickTime Movie Header[0].Selection Time": "0",
+      "QuickTime Movie Header[0].Current Time": "0",
+      "File[0].File Modified Date": "Sun Jul 06 12:53:46 -03:00 2025"
+    },
+    "audioProperties": {
+      "Duration": "00:13:17.8453333",
+      "QuickTime Movie Header[0].TrackId": "48000",
+      "QuickTime Movie Header[0].Duration": "00:13:17.8453333",
+      "QuickTime Movie Header[0].Preferred Volume": "1",
+      "QuickTime Movie Header[0].Preview Duration": "0",
+      "QuickTime Movie Header[0].Selection Duration": "0",
+      "QuickTime Movie Header[0].Next Track Id": "2",
+      "QuickTime Track Header[0].TrackId": "1",
+      "QuickTime Track Header[0].Duration": "38296576",
+      "QuickTime Track Header[0].Volume": "1"
+    },
+    "fileInfo": {
+      "File Size": "6694419 bytes",
+      "Major Brand": "M4A ",
+      "fileName": "aeropuerto_STG_12.m4a",
+      "fileSizeBytes": 6694419,
+      "fileSize": "6537.52 KB",
+      "contentType": "audio/mp4",
+      "physicalPath": "/Users/leandrodisconzi/Documents/sa_server/ollama/static/transcripts/transcripts_audio/aeropuerto_STG_12.m4a"
+    },
+    "location": {},
+    "deviceInfo": {
+      "QuickTime Movie Header[0].Version": "0",
+      "QuickTime Track Header[0].Version": "0"
+    }
+  },
+  "metadata_extracted_at": "2025-08-22T10:02:17.191534"
+}

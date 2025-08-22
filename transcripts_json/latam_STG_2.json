@@ -1,0 +1,142 @@
+{
+  "title": "latam_STG_2",
+  "subtitle": "SU Carta",
+  "filename": "latam_STG_2",
+  "content": [
+    {
+      "id": "0",
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 0.03,
+      "end": 5.84,
+      "text": " ¿Aquí está su carta, don Leandro?"
+    },
+    {
+      "id": "2",
+      "speaker": "SPEAKER_01",
+      "start": 3.42,
+      "end": 3.57,
+      "text": " ¿Mi carta?"
+    },
+    {
+      "id": "3",
+      "speaker": "SPEAKER_01",
+      "start": 4.5,
+      "end": 4.81,
+      "text": " Sí"
+    },
+    {
+      "id": "4",
+      "speaker": "SPEAKER_03",
+      "start": 5.84,
+      "end": 6.39,
+      "text": "Déjame leer"
+    },
+    {
+      "id": "0",
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 0.03,
+      "end": 1.84,
+      "text": "...agresión...."
+    },
+    {
+      "id": "1",
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 2.9,
+      "end": 9.38,
+      "text": " ¿Y la entrada, ingresar a la aeronave sin autorización, si usted tiene alguna prueba para eso?"
+    },
+    {
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 8.74,
+      "end": 13,
+      "text": " Eso lo tiene que ver después con el área legal, cuando los contactam.. Eso no lo vemos  nosotros"
+    },
+    {
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 14,
+      "end": 15,
+      "text": "la area legal."
+    },
+    {
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 15,
+      "end": 17,
+      "text": "entonces, quien llego a esta conclusion  entonces?"
+    },
+    {
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 17,
+      "end": 19.2,
+      "text": "Eso nos vamos ver la area legal, ellos "
+    },
+    {
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 19.2,
+      "end": 23,
+      "text": "tienen neste momento las imagens e ...?????"
+    },
+    {
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 23,
+      "end": 34.2,
+      "text": "Bacana. Y yo? como passagero, como cliente? Me quedo botado, sin mi pasage, proibido de volar con la Latam..."
+    },
+    {
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 34.2,
+      "end": 38.1,
+      "text": "Segundo la informacion que nosotros tenemos, NO LE PODEMOS DAR OUTRA OPCION."
+    },
+    {
+      "speaker": "Latam Supervisora (Antonela)",
+      "start": 38.1,
+      "end": 40,
+      "text": "Ya, muchas gracias."
+    },
+    {
+      "id": "8",
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 40.94,
+      "end": 43.25,
+      "text": " Buenas noches. Muchas gracias."
+    }
+  ],
+  "recordingDateTime": "2024-07-05T21:59",
+  "metadata": {
+    "timestamps": {
+      "QuickTime Movie Header.Created": "2024-07-06T05:59:11.000Z",
+      "QuickTime Movie Header[0].Preview Time": "0",
+      "QuickTime Movie Header[0].Poster Time": "0",
+      "QuickTime Movie Header[0].Selection Time": "0",
+      "QuickTime Movie Header[0].Current Time": "0",
+      "File[0].File Modified Date": "Sun Jul 06 12:53:47 -03:00 2025"
+    },
+    "audioProperties": {
+      "Duration": "00:02:05.5253333",
+      "QuickTime Movie Header[0].TrackId": "48000",
+      "QuickTime Movie Header[0].Duration": "00:02:05.5253333",
+      "QuickTime Movie Header[0].Preferred Volume": "1",
+      "QuickTime Movie Header[0].Preview Duration": "0",
+      "QuickTime Movie Header[0].Selection Duration": "0",
+      "QuickTime Movie Header[0].Next Track Id": "2",
+      "QuickTime Track Header[0].TrackId": "1",
+      "QuickTime Track Header[0].Duration": "6025216",
+      "QuickTime Track Header[0].Volume": "1"
+    },
+    "fileInfo": {
+      "File Size": "1047689 bytes",
+      "Major Brand": "M4A ",
+      "fileName": "latam_STG_2.m4a",
+      "fileSizeBytes": 1047689,
+      "fileSize": "1023.13 KB",
+      "contentType": "audio/mp4",
+      "physicalPath": "/Users/leandrodisconzi/Documents/sa_server/ollama/static/transcripts/transcripts_audio/latam_STG_2.m4a"
+    },
+    "location": {},
+    "deviceInfo": {
+      "QuickTime Movie Header[0].Version": "0",
+      "QuickTime Track Header[0].Version": "0"
+    }
+  },
+  "metadata_extracted_at": "2025-08-22T10:02:05.233926"
+}

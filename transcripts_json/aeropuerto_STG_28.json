@@ -1,0 +1,87 @@
+{
+  "title": "aeropuerto_STG_28",
+  "subtitle": "Imported segment",
+  "filename": "aeropuerto_STG_28",
+  "content": [
+    {
+      "speaker": "Latam Supervisor",
+      "start": 0.03,
+      "end": 1.99,
+      "text": " dice segurída que iba a venir.",
+      "id": 0
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 2.75,
+      "end": 3.36,
+      "text": " ¡Ya! ¡Perdón!",
+      "id": 1
+    },
+    {
+      "speaker": "Latam Supervisor",
+      "start": 3.09,
+      "end": 7.86,
+      "text": " En realidad, el correo electrónico que se envía es como por temas internos de Latam.",
+      "id": 2
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 8.32,
+      "end": 9.5,
+      "text": " Yo necesito el impreso.  ",
+      "id": 3
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 9.5,
+      "end": 11.25,
+      "text": "Es que hoy no le van a entregar nada.",
+      "id": 4
+    },
+    {
+      "speaker": "Leandro Disconzi (passenger)",
+      "start": 11.25,
+      "end": 13,
+      "text": "Mira, ¿por qué no me van a entregar nada si me sacaron del vuelo a...",
+      "id": 5
+    }
+  ],
+  "recordingDateTime": "2024-07-05T20:39",
+  "metadata": {
+    "timestamps": {
+      "QuickTime Movie Header.Created": "2024-07-06T04:39:55.000Z",
+      "QuickTime Movie Header[0].Preview Time": "0",
+      "QuickTime Movie Header[0].Poster Time": "0",
+      "QuickTime Movie Header[0].Selection Time": "0",
+      "QuickTime Movie Header[0].Current Time": "0",
+      "File[0].File Modified Date": "Sun Jul 06 12:53:46 -03:00 2025"
+    },
+    "audioProperties": {
+      "Duration": "00:02:17.6014512",
+      "QuickTime Movie Header[0].TrackId": "44100",
+      "QuickTime Movie Header[0].Duration": "00:02:17.6014512",
+      "QuickTime Movie Header[0].Preferred Volume": "1",
+      "QuickTime Movie Header[0].Preview Duration": "0",
+      "QuickTime Movie Header[0].Selection Duration": "0",
+      "QuickTime Movie Header[0].Next Track Id": "2",
+      "QuickTime Track Header[0].TrackId": "1",
+      "QuickTime Track Header[0].Duration": "6068224",
+      "QuickTime Track Header[0].Volume": "1"
+    },
+    "fileInfo": {
+      "File Size": "3924899 bytes",
+      "Major Brand": "M4A ",
+      "fileName": "aeropuerto_STG_28.m4a",
+      "fileSizeBytes": 3924899,
+      "fileSize": "3832.91 KB",
+      "contentType": "audio/mp4",
+      "physicalPath": "/Users/leandrodisconzi/Documents/sa_server/ollama/static/transcripts/transcripts_audio/aeropuerto_STG_28.m4a"
+    },
+    "location": {},
+    "deviceInfo": {
+      "QuickTime Movie Header[0].Version": "0",
+      "QuickTime Track Header[0].Version": "0"
+    }
+  },
+  "metadata_extracted_at": "2025-08-22T10:02:14.274746"
+}
